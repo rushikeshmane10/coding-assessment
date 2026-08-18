@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499,
+    "img": "https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6eb1dc50897b98e31754b6cf51b831787bffdc3dee75a82bc571c3c792cb3ca9bcecc23cc6a9a160d639ae1ff200b94df8bc92e0583a36e54cbe992d1ba76f3952"
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/8b9cc22f-fc1a-58c0-bc42-02a311c462ca/0f6ffcc5-5fe2-591a-a993-de92167522c3.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ultra-Wide Monitor",
+    "category": "Electronics",
+    "price": 999,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/5617d2e7-701b-5039-a9dd-7332a6691f04/8931c024-470f-58cb-905c-93e0cf244a6b.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/effdc835-88f2-5b34-8915-b99a185730e2/858f0e41-1989-52a1-8c0a-acc2d3dffc1a.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 1199,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/38b01f55-fddb-52b4-9228-00f71e6aec18/a4c0d73b-5460-523c-89a0-2a2f8d05057d.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Wireless Keyboard",
+    "category": "Electronics",
+    "price": 129,
+    "img": "https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ecd9e6fee02aa278a827186f85128d42d28d006135ed4c61fe8b59661c6000ebdd3bbf371212387a64535fd166a04494b9d0125f206442c38c349325d8e24acd9"
+  },
+  {
+    "id": 7,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 79,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/e67331b6-f16b-5bc1-9f7b-c85b7beee529/b3f2099c-935d-5f58-aee0-e982ddd7faa8.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 159,
+    "img": "https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e3ad3c20ab68d355a535d170f650d5f0e65a83a599432d75de905e307c576df64d7520fb41cfda638a7c9cba50a2762007ce893d6a9a9b6997bccf72f0b20afe0"
+  },
+  {
+    "id": 9,
+    "name": "USB-C Hub",
+    "category": "Electronics",
+    "price": 69,
+    "img": "https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6edfa4f89002039ff25d18df31b38b415bdc842f77c8e49b402b5f86506f72abbb79086aebea731ef321810aa9c2d4c94fcc40b7101c88b99cce8a7393c6f83e2d"
+  },
+  {
+    "id": 10,
+    "name": "Webcam HD",
+    "category": "Electronics",
+    "price": 149,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/f6ec97b3-9ccb-5543-8adf-1d6542ddfc50/78b7eb7a-896e-57ff-b047-c69590dd28e7.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Desk Lamp",
+    "category": "Furniture",
+    "price": 89,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/aa31451c-512b-5de0-b4a6-254d050c4433/c7562025-858a-52f9-9b87-56d12b452965.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Bookshelf",
+    "category": "Furniture",
+    "price": 299,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/0bec656d-6493-5578-9b18-912a41d4062f/aec8f940-3469-5597-816f-0dd903b3407c.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Office Sofa",
+    "category": "Furniture",
+    "price": 899,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/8e671808-7fdd-5a1e-8c8f-1c513a529303/39dd770e-6217-56dc-a5bb-5c98844baf9b.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Storage Cabinet",
+    "category": "Furniture",
+    "price": 449,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/814e2c1c-6d5d-5dbf-a073-bfc82fd4acd5/4590e1fd-9b36-5ef1-8ec7-d2b86ba93f89.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Office Table",
+    "category": "Furniture",
+    "price": 599,
+    "img": "https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e4a9133e46cb603f0a4fb6830b1bf21a4617fcd0525cf2ed6eeb5239d1fffd75b56c39ac0840996d8a1d0e9dad90425ef2a9399f229de3f6540d4618ca13c439f"
+  },
+  {
+    "id": 16,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 199,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/05b7cdda-7b08-597d-aeb8-40e7dfbb50ac/f6724e64-6431-5dde-8828-91dc386d837c.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 349,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/5f80d09b-8ec3-5069-9f67-428c19a41b0e/78b7eb7a-896e-57ff-b047-c69590dd28e7.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Tablet Pro",
+    "category": "Electronics",
+    "price": 699,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/1e64d66e-189d-577b-9795-c37963156967/e91e73d4-022b-59db-9713-717a2a198855.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Portable SSD",
+    "category": "Electronics",
+    "price": 179,
+    "img": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4163cfe4-3dd8-528c-a796-dc22c8b49429/73095ce0-a330-5d3f-888f-7d0143229c50.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Gaming Monitor",
+    "category": "Electronics",
+    "price": 599,
+    "img": "https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e72ab706c5071d4c303d5f40402dd5070a16f272dce032dfcfe4eeb4a797d29c738ae97216b37ca789f60bdf6dad715e6ff076e8077c0cb1eba0d2e56d54b5372"
+  }
+]
